@@ -49,6 +49,7 @@
 - Memory Efficiency: While the Iris dataset is tiny, train_test_split creates copies of the data. For massive datasets (gigabytes in size), data scientists often use indices or "generators" to split data without duplicating the memory footprint, ensuring the system doesn't crash.
 - Checking the Shape: A mandatory "sanity check" after splitting is to use the .shape attribute on your new arrays. For an 80/20 split on Iris, you should verify that X_train.shape returns (120, 4) and X_test.shape returns (30, 4), ensuring no rows were lost in the process.
 - Multiclass Classification: Because there are some three species to predict, it is a classic example of a like multiclass classification problem rather than a binary one.
+- Multiclass Evaluation Metrics: Beyond basic accuracy, Iris teaches how to properly calculate and interpret precision, recall, and F1-score when there are more than two classes. It provides a clean environment to compare macro-averaging, micro-averaging, and weighted-averaging strategies.
 
 ```
 import sklearn
