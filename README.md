@@ -50,6 +50,7 @@
 - Checking the Shape: A mandatory "sanity check" after splitting is to use the .shape attribute on your new arrays. For an 80/20 split on Iris, you should verify that X_train.shape returns (120, 4) and X_test.shape returns (30, 4), ensuring no rows were lost in the process.
 - Multiclass Classification: Because there are some three species to predict, it is a classic example of a like multiclass classification problem rather than a binary one.
 - Multiclass Evaluation Metrics: Beyond basic accuracy, Iris teaches how to properly calculate and interpret precision, recall, and F1-score when there are more than two classes. It provides a clean environment to compare macro-averaging, micro-averaging, and weighted-averaging strategies.
+- Stratified Sampling: Because the dataset has a balanced 50-50-50 split across the three species, a random train-test split can accidentally skew the class proportions in a small sample. This makes Iris a classic example for practicing stratify=y in train_test_split to ensure every subset maintains the exact same class ratio.
 
 ```
 import sklearn
