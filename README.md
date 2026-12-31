@@ -52,6 +52,7 @@
 - Multiclass Evaluation Metrics: Beyond basic accuracy, Iris teaches how to properly calculate and interpret precision, recall, and F1-score when there are more than two classes. It provides a clean environment to compare macro-averaging, micro-averaging, and weighted-averaging strategies.
 - Stratified Sampling: Because the dataset has a balanced 50-50-50 split across the three species, a random train-test split can accidentally skew the class proportions in a small sample. This makes Iris a classic example for practicing stratify=y in train_test_split to ensure every subset maintains the exact same class ratio.
 - Cross-Validation Stability: With only 150 rows, a single train-test split can swing wildly depending on which flowers land in the test set. Iris makes it straightforward to compare k-fold and repeated stratified cross-validation so students see how average scores and standard deviations stabilize evaluation.
+- Calibration Curves & Thresholding: Even when a classifier gets the argmax class right, its confidence scores can be over- or under-calibrated. Iris lets learners plot reliability diagrams and inspect how temperature scaling or probability calibration shifts confidence on the overlapping Versicolor and Virginica samples.
 
 ```
 import sklearn
